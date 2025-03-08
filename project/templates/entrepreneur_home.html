@@ -1,0 +1,49 @@
+ {% extends 'base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Welcome, {{ user.first_name }} {{ user.last_name }}</h3>
+                </div>
+                <div class="card-body">
+                    <h5 class="card-title">Entrepreneur Dashboard</h5>
+                    <p class="card-text">Your account balance: ${{ user.money }}</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">My Companies</h5>
+                                    <p class="card-text">Manage your registered companies</p>
+                                    <a href="#" class="btn btn-primary">View Companies</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">Investment Requests</h5>
+                                    <p class="card-text">View and manage investment requests</p>
+                                    <a href="#" class="btn btn-primary">View Requests</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5 class="card-title">Profile</h5>
+                                    <p class="card-text">Update your profile information</p>
+                                    <a href="#" class="btn btn-primary">Edit Profile</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}  
