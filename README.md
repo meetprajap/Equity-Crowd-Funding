@@ -2,9 +2,8 @@
 
 A Django web application that connects entrepreneurs who want to raise capital with investors who want to own a share of early-stage companies.
 
-<!-- Once the app is hosted, add the link here:
-**Live Demo:** https://your-app-url
--->
+
+**Live Demo:** https://djangop-4.onrender.com/
 
 > This is a learning/demo project. Wallet funds are simulated and no real money is transferred.
 
